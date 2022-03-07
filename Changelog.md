@@ -1,0 +1,4 @@
+# Version 2.0.0
+7 March 2022
+
+Bot has a new host to prevent it from going offline frequently. Code was also overhauled and some new features added.
