@@ -1,13 +1,16 @@
 # Version 2.0.1
-2 April 2022
+### 2 April 2022
 
-* $remind command added
+**New Features**
+* `$remind` command added.
 
+**Bug Fixes**
+* Change Log link in the `$help` response was corrected to go to the right page.
 
 ***
 
 
 # Version 2.0.0
-7 March 2022
+### 7 March 2022
 
 Bot has a new host to prevent it from going offline frequently. Code was also overhauled and some new features added.
