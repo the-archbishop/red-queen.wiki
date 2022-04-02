@@ -1,3 +1,12 @@
+# Version 2.0.1
+2 April 2022
+
+* $remind command added
+
+
+***
+
+
 # Version 2.0.0
 7 March 2022
 
