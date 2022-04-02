@@ -1,1 +1,1 @@
-Welcome to the red-queen wiki!
+Welcome to the Red Queen wiki!
