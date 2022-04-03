@@ -1,5 +1,13 @@
+# Version 2.1.0
+### 3 April 2022
+
+**New Features**
+* Music player added
+
+***
+
 # Version 2.0.1
-### 2 April 2022
+### 30 March 2022
 
 **New Features**
 * `$remind` command added.
