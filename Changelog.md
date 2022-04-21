@@ -1,3 +1,14 @@
+# Version 2.1.1
+### 21 April 2022
+
+**New Features**
+* Poll command added - allows the user to create a simple yes/no poll
+
+**Bug Fixes**
+* Removed message deprecated warnings in the console, switched to messageCreate
+
+***
+
 # Version 2.1.0
 ### 3 April 2022
 
