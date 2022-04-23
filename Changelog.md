@@ -1,3 +1,11 @@
+# Version 2.1.2
+### 23 April 2022
+
+**New Features**
+* COVID-19 commands to display current and historical data by state
+
+***
+
 # Version 2.1.1
 ### 21 April 2022
 
