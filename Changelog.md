@@ -1,5 +1,5 @@
 # Version 2.2.0
-### 23 April 2022
+### 24 April 2022
 
 **New Features**
 * Events features added
