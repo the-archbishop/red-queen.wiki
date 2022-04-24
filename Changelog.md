@@ -1,3 +1,14 @@
+# Version 2.2.0
+### 23 April 2022
+
+**New Features**
+* Events features added
+** $event-channel: Sets a permanent channel on your server for all of your events to go to. If not set, events will display and create threads in the channel they are submitted in.
+** $event: Schedules the event.
+* DnD Day Picker: A simple poll, asking folks to pick their preferred days of the week for the upcomong DnD game. Days are picked using numbered reactions on the message.
+
+***
+
 # Version 2.1.2
 ### 23 April 2022
 
